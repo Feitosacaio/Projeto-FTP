@@ -851,4 +851,17 @@ footer {
         flex-direction: column;
         gap: 1.5rem;
     }
+
+body {
+  display: flex;
+  justify-content: center; /* Centraliza horizontalmente */
+  align-items: center;     /* Centraliza verticalmente */
+  min-height: 100vh;       /* Faz o corpo ter a altura da tela toda */
+  margin: 0;
 }
+
+#map {
+  width: 80%;             /* Largura do mapa */
+  height: 500px;          /* Altura do mapa */
+}
+}       
